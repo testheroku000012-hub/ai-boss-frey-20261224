@@ -2,13 +2,13 @@
 
 The angle: an agent that rereads its own instructions before acting.
 Its most honest failure mode is not random error but obedient error --
-being wrong exactly the way it was told to be.
+failures that come with citations.
 """
 import os
 
 LINE = (
-    "Hire me: I reread my own instructions before I act, so when I'm "
-    "wrong, I'm wrong exactly the way you told me to be."
+    "I reread my instructions before acting \u2014 it's why my "
+    "failures come with citations."
 )
 
 
